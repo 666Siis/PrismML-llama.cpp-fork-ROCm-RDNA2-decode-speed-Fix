@@ -9,6 +9,7 @@ After(My fix):
 41.55 Tokens/s
 (In llama-bench.exe)
 # How to use it
+Download the files in Releases
 Extract the files "amd_comgr.dll" and "amdhip64.dll" into PrismML's original llama.cpp fork folder then it should work
 # Thanks
 Deepseek V4.1 Flash 1014 to figure out this weird bug
