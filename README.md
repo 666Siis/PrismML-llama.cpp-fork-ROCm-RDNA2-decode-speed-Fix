@@ -8,6 +8,9 @@ Before(PrismML's original llama.cpp ROCm Fork):
 After(My fix):
 41.55 Tokens/s
 (In llama-bench.exe)
+# Supported GPUs
+RDNA2 gfx1030: AMD Radeon RX 6800 ✔ AMD Radeon RX 6800 XT ⚠ Not sure AMD Radeon RX 6900 ⚠ Not sure AMD Radeon RX 6900 XT ⚠ Not sure
+RDNA3 gfx1100: AMD Radeon RX 7900 XTX: ⚠ Not sure
 # How to use it
 Download the files in Releases
 Extract the files "amd_comgr.dll" and "amdhip64.dll" into PrismML's original llama.cpp fork folder then it should work
