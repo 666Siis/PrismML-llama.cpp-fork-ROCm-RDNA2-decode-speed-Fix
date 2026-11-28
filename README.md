@@ -13,3 +13,4 @@ Extract the files "amd_comgr.dll" and "amdhip64.dll" into PrismML's original lla
 # Thanks
 Deepseek V4.1 Flash 1014 to figure out this weird bug
 (my mother language is not English language sry for weird grammars)
+This is my first project gimme a star if u like this fr :3 love yall
