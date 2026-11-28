@@ -1,2 +1,15 @@
-# PrismML-llama.cpp-fork-ROCm-RDNA2-decode-speed-Fix
-In PrismML's llama.cpp for their Ternary Bonsai PTQ1_0/PQ2_0 support forks, AMD Radeon Graphic Cards(e.g. RX 6800) was not officially supported due to a bug that it puts your model into ram instead of vram and uses your CPU processor  to decode instead of your GPU(ggml-hip.dll was not even loaded), makes it super super slow. This is a fix
+# PrismML's llama.cpp ROCm Fix
+In PrismML's llama.cpp for their Ternary Bonsai PTQ1_0/PQ2_0 support forks, AMD Radeon Graphic Cards(e.g. RX 6800) was not officially supported due to a bug that it offloads your model into ram instead of vram and uses your CPU processor to decode instead of your GPU(somehow like the reason is ggml-hip.dll was not even correctly loaded idrk why), makes it super super slow. This is a fix that let llama.cpp use GPU to work again lol
+# Benchmarks
+In my own machine,
+AMD Radeon RX 6800/gfx1030 VRam:16GiB GDDR6-256bit
+Before(PrismML's original llama.cpp ROCm Fork):
+~2.5-3 Tokens/s
+After(My fix):
+41.55 Tokens/s
+(In llama-bench.exe)
+# How to use it
+Extract the files "amd_comgr.dll" and "amdhip64.dll" into PrismML's original llama.cpp fork folder then it should work
+# Thanks
+Deepseek V4.1 Flash 1014 to figure out this weird bug
+(my mother language is not English language sry for weird grammars)
