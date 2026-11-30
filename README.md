@@ -15,6 +15,7 @@ Other AMD GPUs: Not sure
 Download the files in Releases
 Extract the files "amd_comgr.dll" and "amdhip64.dll" into PrismML's original llama.cpp fork folder then it should work
 If it doesnt work, try download my full llama.cpp rocm file 'ROCm-llamacpp.zip' in Release
+Or use the powershell script to fetch the right version of rocm runtime in your computer
 # Suggest set-up for this version of llama.cpp ROCm
 MTP n-max = 3
 Temperature = 0.7
