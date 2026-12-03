@@ -22,5 +22,5 @@ Temperature = 0.7
 turn on MTP to decode
 # Thanks
 Deepseek V4.1 Flash 1014 to figure out this weird bug
-(my mother language is not English language sry for weird grammars)
+(sry for rlly rlly weird grammars)
 This is my first project gimme a star if u like this fr :3 love yall
